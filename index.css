@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'DM Serif Display', Georgia, serif;
+  --color-ink: #20201f;
+  --color-charcoal: #383835;
+  --color-muted: #66665f;
+  --color-canvas: #f7f7f2;
+  --color-cream: #f4f0e9;
+  --color-sand: #e8e5df;
+  --color-line: #e3e3dc;
+  --color-lilac: #dcd3f3;
+  --color-lilac-deep: #c9b9eb;
+  --color-lilac-soft: #efebf7;
+  --color-success: #2d7557;
+  --color-warning: #956109;
+  --color-live: #bc344e;
+  --color-info: #3264a0;
+  --breakpoint-md: 50rem;
+}
+
+@keyframes gift-rise {
+  0% { transform: translateY(30px) scale(.7); opacity: 0; }
+  20%, 75% { transform: translateY(0) scale(1); opacity: 1; }
+  100% { transform: translateY(-65px) scale(1.1); opacity: 0; }
+}

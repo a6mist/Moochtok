@@ -1,0 +1,10 @@
+{
+  "description": "A fashion social commerce platform for Filipino shoppers and merchants, combining clothing discovery, shopping, livestreams, and tools for growing merchant businesses.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
